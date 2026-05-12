@@ -1,0 +1,512 @@
+.trending-farming-page {
+  display: grid;
+  gap: 18px;
+  color: var(--text);
+}
+
+.tf-hero,
+.tf-detail-main,
+.tf-demand-card,
+.tf-profit-card,
+.tf-video-card,
+.tf-products-section,
+.tf-marketplace-section,
+.tf-map-section {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(37, 99, 235, .12), transparent 22rem),
+    radial-gradient(circle at 12% 80%, rgba(34, 197, 94, .12), transparent 18rem),
+    rgba(255, 255, 255, .86);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(22px);
+}
+
+.tf-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, .5fr);
+  gap: 18px;
+  align-items: center;
+  padding: 24px;
+}
+
+.tf-hero h2,
+.tf-detail-head h2 {
+  color: var(--text);
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.05;
+}
+
+.tf-hero p,
+.tf-option-card p,
+.tf-info-grid p,
+.tf-demand-card p,
+.tf-video-module p {
+  color: #52675d;
+}
+
+.tf-flow,
+.tf-tags,
+.tf-required-products,
+.tf-video-actions,
+.tf-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tf-flow span,
+.tf-tags span,
+.tf-required-products span {
+  padding: 8px 10px;
+  border: 1px solid rgba(34, 197, 94, .18);
+  border-radius: 999px;
+  color: #123021;
+  background: rgba(240, 253, 244, .86);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.tf-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.tf-option-card,
+.tf-info-grid article,
+.tf-video-module,
+.supplier-card {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .82);
+  box-shadow: 0 16px 36px rgba(31, 72, 55, .08);
+}
+
+.tf-option-card {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+}
+
+.tf-option-card.active {
+  border-color: rgba(37, 99, 235, .28);
+  box-shadow: 0 18px 44px rgba(37, 99, 235, .12);
+}
+
+.tf-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  background: rgba(34, 197, 94, .12);
+  font-size: 28px;
+}
+
+.tf-icon.large {
+  width: 70px;
+  height: 70px;
+  font-size: 38px;
+}
+
+.tf-option-card h3,
+.tf-info-grid h3,
+.tf-demand-card h3,
+.tf-profit-card h3,
+.tf-video-card h3,
+.tf-products-section h3,
+.tf-marketplace-section h3,
+.tf-map-section h3 {
+  color: var(--text);
+}
+
+.tf-option-card strong {
+  color: var(--green);
+  font-size: 20px;
+}
+
+.tf-option-card button,
+.tf-price-row button,
+.tf-video-actions button {
+  min-height: 40px;
+  padding: 0 13px;
+  border-radius: 13px;
+  color: white;
+  background: linear-gradient(135deg, var(--neon), var(--blue));
+  font-weight: 900;
+}
+
+.tf-detail-layout,
+.tf-profit-training-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .48fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.tf-profit-training-grid {
+  grid-template-columns: 1fr;
+}
+
+.tf-detail-main,
+.tf-demand-card,
+.tf-profit-card,
+.tf-video-card,
+.tf-products-section,
+.tf-marketplace-section,
+.tf-map-section {
+  padding: 22px;
+}
+
+.tf-detail-head,
+.section-mini-head {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.section-mini-head svg,
+.tf-demand-card > svg {
+  color: var(--blue);
+  font-size: 25px;
+}
+
+.tf-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.tf-info-grid article {
+  padding: 15px;
+}
+
+.tf-info-grid ul {
+  display: grid;
+  gap: 7px;
+  margin-top: 8px;
+  color: #40584d;
+  list-style-position: inside;
+}
+
+.tf-demand-card {
+  display: grid;
+  align-content: start;
+  align-self: start;
+  gap: 10px;
+}
+
+.tf-demand-card h3 {
+  color: var(--green);
+  font-size: 34px;
+}
+
+.tf-profit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.tf-profit-grid span {
+  padding: 12px;
+  border: 1px solid rgba(37, 99, 235, .12);
+  border-radius: 14px;
+  color: #52675d;
+  background: rgba(239, 246, 255, .62);
+  font-weight: 900;
+  text-transform: capitalize;
+}
+
+.tf-profit-grid strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--text);
+  font-size: 18px;
+}
+
+.tf-video-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.tf-video-module {
+  display: grid;
+  gap: 9px;
+  padding: 14px;
+}
+
+.video-thumb {
+  min-height: 96px;
+  display: grid;
+  place-items: center;
+  gap: 6px;
+  border: 1px dashed rgba(37, 99, 235, .22);
+  border-radius: 16px;
+  color: var(--blue);
+  background: rgba(239, 246, 255, .68);
+  font-weight: 900;
+}
+
+.tf-video-actions .ghost-button {
+  color: #123021;
+  background: white;
+}
+
+.tf-video-actions .done {
+  background: #16a34a;
+}
+
+.tf-products-section,
+.tf-marketplace-section,
+.tf-map-section {
+  display: grid;
+  gap: 14px;
+}
+
+.tf-required-products span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.tf-market-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.tf-filters label {
+  display: grid;
+  gap: 6px;
+  color: #123021;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.tf-filters .tf-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+}
+
+.tf-price-table {
+  display: grid;
+  gap: 7px;
+  overflow-x: auto;
+}
+
+.tf-price-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1.3fr .75fr .9fr .75fr .65fr .85fr .9fr;
+  gap: 10px;
+  align-items: center;
+  min-width: 980px;
+  padding: 12px;
+  border: 1px solid rgba(34, 99, 77, .1);
+  border-radius: 14px;
+  color: #40584d;
+  background: rgba(255, 255, 255, .8);
+  font-weight: 800;
+}
+
+.tf-price-row.head {
+  color: #123021;
+  background: rgba(240, 253, 244, .9);
+  font-weight: 900;
+}
+
+.tf-empty {
+  color: #52675d;
+}
+
+.nursery-map-panel {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(300px, .7fr);
+  gap: 14px;
+}
+
+.nursery-map-canvas {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  border: 1px solid rgba(34, 99, 77, .12);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 60% 42%, rgba(34, 197, 94, .2), transparent 8rem),
+    linear-gradient(90deg, rgba(34, 197, 94, .08) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(37, 99, 235, .08) 1px, transparent 1px),
+    #f1fbf5;
+  background-size: auto, 58px 58px, 58px 58px, auto;
+}
+
+.supplier-pin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(135deg, var(--neon), var(--blue));
+  box-shadow: 0 10px 30px rgba(37, 99, 235, .22);
+}
+
+.pin-1 { left: 42%; top: 34%; }
+.pin-2 { left: 25%; top: 46%; }
+.pin-3 { left: 54%; top: 58%; }
+.pin-4 { left: 64%; top: 28%; }
+.pin-5 { left: 72%; top: 68%; }
+.pin-6 { left: 33%; top: 72%; }
+
+.map-center-pulse {
+  position: absolute;
+  left: 48%;
+  top: 48%;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  color: white;
+  background: #16a34a;
+  font-size: 12px;
+  font-weight: 900;
+  box-shadow: 0 0 0 14px rgba(34, 197, 94, .12);
+}
+
+.map-scale {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  color: #14532d;
+  font-weight: 900;
+}
+
+.supplier-list {
+  display: grid;
+  gap: 10px;
+}
+
+.supplier-card {
+  display: grid;
+  gap: 8px;
+  padding: 13px;
+}
+
+.supplier-card span {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.supplier-card p,
+.supplier-card small {
+  color: #52675d;
+}
+
+.supplier-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 1000px) {
+  .tf-hero,
+  .tf-detail-layout,
+  .tf-profit-training-grid,
+  .nursery-map-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .tf-hero,
+  .tf-detail-main,
+  .tf-demand-card,
+  .tf-profit-card,
+  .tf-resource-card,
+  .tf-products-section,
+  .tf-marketplace-section,
+  .tf-map-section {
+    padding: 16px;
+  }
+}
+
+.tf-resource-card {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .78);
+  box-shadow: var(--shadow);
+}
+
+.tf-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.tf-resource-module {
+  display: grid;
+  gap: 9px;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: #f8fffb;
+}
+
+.tf-resource-module svg {
+  color: var(--blue);
+  font-size: 24px;
+}
+
+.tf-resource-module p {
+  color: var(--muted);
+}
+
+.tf-resource-module a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(135deg, var(--neon), var(--blue));
+  font-weight: 900;
+}
+
+/* Contrast polish for smart/trending farming */
+.tf-option-card strong,
+.tf-demand-card h3,
+.tf-icon,
+.tf-required-products span,
+.tf-profit-grid strong,
+.supplier-card span,
+.tf-resource-module svg {
+  color: #14532d;
+}
+
+.section-mini-head svg,
+.tf-demand-card > svg {
+  color: #2563eb;
+}
+
+.tf-flow span,
+.tf-tags span,
+.tf-required-products span {
+  color: #123021;
+  background: #eef7f1;
+}

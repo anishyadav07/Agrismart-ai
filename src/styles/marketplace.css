@@ -1,0 +1,180 @@
+.marketplace-section{
+
+  padding:30px 10px;
+}
+
+.marketplace-header{
+
+  text-align:center;
+
+  margin-bottom:50px;
+}
+
+.marketplace-header h2{
+
+  font-size:46px;
+
+  color:#263238;
+
+  margin-bottom:16px;
+
+  font-family:'Poppins', sans-serif;
+}
+
+.marketplace-header p{
+
+  color:#607D8B;
+
+  font-size:18px;
+
+  max-width:700px;
+
+  margin:auto;
+
+  line-height:1.7;
+}
+
+.marketplace-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(260px,1fr));
+
+  gap:28px;
+}
+
+.product-card{
+
+  background:#FFFFFF;
+
+  border:1px solid #E8F5E9;
+
+  border-radius:24px;
+
+  padding:28px;
+
+  transition:0.3s ease;
+
+  position:relative;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 6px 18px rgba(0,0,0,0.06);
+}
+
+.product-card:hover{
+
+  transform:translateY(-6px);
+
+  box-shadow:
+  0 12px 28px rgba(76,175,80,0.12);
+}
+
+.product-badge{
+
+  display:inline-block;
+
+  background:#E8F5E9;
+
+  color:#2E7D32;
+
+  padding:8px 14px;
+
+  border-radius:14px;
+
+  font-size:13px;
+
+  font-weight:600;
+
+  margin-bottom:22px;
+}
+
+.product-card h3{
+
+  font-size:24px;
+
+  color:#263238;
+
+  margin-bottom:18px;
+
+  font-family:'Poppins', sans-serif;
+}
+
+.product-rating{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:8px;
+
+  color:#FFC857;
+
+  font-size:16px;
+
+  margin-bottom:20px;
+}
+
+.product-rating span{
+
+  color:#607D8B;
+
+  font-weight:600;
+}
+
+.product-price{
+
+  font-size:30px;
+
+  font-weight:700;
+
+  color:#2E7D32;
+
+  margin-bottom:24px;
+}
+
+.product-card button{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #4CAF50,
+    #66BB6A
+  );
+
+  color:white;
+
+  font-size:15px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:10px;
+
+  transition:0.3s ease;
+}
+
+.product-card button:hover{
+
+  transform:translateY(-2px);
+
+  box-shadow:
+  0 10px 22px rgba(76,175,80,0.18);
+}

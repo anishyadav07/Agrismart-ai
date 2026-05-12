@@ -1,0 +1,354 @@
+.processing-slide {
+  min-height: calc(100vh - 120px);
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(34, 197, 94, .16), transparent 20rem),
+    linear-gradient(180deg, rgba(240, 255, 244, .88), rgba(255, 255, 255, .78));
+  box-shadow: var(--shadow);
+}
+
+.processing-hero-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.processing-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  margin-bottom: 10px;
+  padding: 9px 13px;
+  border-radius: 999px;
+  color: #b45309;
+  background: #fff3d8;
+  font-weight: 900;
+}
+
+.processing-title h2 {
+  margin-bottom: 8px;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.02;
+}
+
+.processing-title p {
+  font-size: 19px;
+}
+
+.profit-summary-pill {
+  display: grid;
+  grid-template-columns: 30px 1fr 28px 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid rgba(34, 197, 94, .26);
+  border-radius: 18px;
+  background: rgba(236, 253, 245, .9);
+}
+
+.profit-summary-pill svg {
+  color: #2f855a;
+}
+
+.profit-summary-pill span,
+.option-metrics span,
+.revenue-breakdown span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.profit-summary-pill strong {
+  color: #24853b;
+  font-size: 24px;
+}
+
+.orange {
+  color: #e85d04 !important;
+}
+
+.green {
+  color: #249044 !important;
+}
+
+.processing-control-card {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) 190px 210px 130px;
+  gap: 14px;
+  align-items: end;
+  margin-bottom: 20px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .86);
+  box-shadow: 0 16px 38px rgba(31, 72, 55, .08);
+}
+
+.processing-control-card label {
+  display: grid;
+  gap: 7px;
+  color: var(--text);
+  font-weight: 900;
+}
+
+.processing-control-card select,
+.processing-control-card input {
+  min-height: 52px;
+  border-radius: 16px;
+  font-size: 18px;
+}
+
+.processing-control-card button {
+  min-height: 52px;
+  border-radius: 16px;
+  color: white;
+  background: linear-gradient(135deg, var(--neon), var(--blue));
+  font-weight: 900;
+}
+
+.processing-recommendation {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 18px;
+  color: white;
+  background: linear-gradient(135deg, #1f9d55, #268e8d);
+  box-shadow: 0 18px 46px rgba(31, 157, 85, .24);
+}
+
+.processing-recommendation p {
+  color: white;
+  font-weight: 900;
+}
+
+.processing-recommendation svg {
+  color: #fde047;
+  min-width: 20px;
+}
+
+.profit-chart-card,
+.processing-option-card {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .86);
+  box-shadow: 0 16px 38px rgba(31, 72, 55, .08);
+}
+
+.profit-chart-card {
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.processing-options-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.processing-options-heading svg {
+  color: #59a85e;
+}
+
+.processing-options-heading h3 {
+  font-size: 28px;
+}
+
+.processing-option-list {
+  display: grid;
+  gap: 16px;
+}
+
+.processing-option-card {
+  overflow: hidden;
+}
+
+.option-summary {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(420px, .9fr);
+  gap: 18px;
+  align-items: center;
+  padding: 22px;
+  color: var(--text);
+  background: transparent;
+  text-align: left;
+}
+
+.option-name-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.option-icon {
+  font-size: 36px;
+}
+
+.option-name-block h4 {
+  font-size: 22px;
+}
+
+.option-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.option-tags span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #24743d;
+  background: #dff8e5;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.option-tags span:nth-child(2) {
+  color: #0f766e;
+  background: #ccfbf1;
+}
+
+.option-tags span:nth-child(3) {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.option-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr)) 24px;
+  gap: 14px;
+  align-items: center;
+}
+
+.option-metrics strong {
+  font-size: 24px;
+}
+
+.option-metrics small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.option-details {
+  display: grid;
+  grid-template-columns: minmax(260px, .9fr) minmax(320px, 1.1fr);
+  gap: 24px;
+  padding: 0 22px 22px;
+  border-top: 1px solid var(--line);
+}
+
+.option-details h5 {
+  margin: 20px 0 12px;
+  font-size: 18px;
+}
+
+.option-details ol,
+.option-details ul {
+  display: grid;
+  gap: 10px;
+  color: var(--text);
+}
+
+.option-details li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.option-details ol span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #2f855a;
+  background: #e4f7e8;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.option-details ul li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.processing-alert {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid rgba(245, 158, 11, .28);
+  border-radius: 16px;
+  color: #92400e;
+  background: #fff9db;
+  font-weight: 800;
+}
+
+.revenue-breakdown {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid rgba(34, 197, 94, .24);
+  border-radius: 18px;
+  background: #f0fff4;
+}
+
+.revenue-breakdown strong {
+  display: block;
+  margin-top: 6px;
+  color: var(--blue);
+  font-size: 22px;
+}
+
+.profit-line {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(34, 197, 94, .2);
+}
+
+.profit-line strong {
+  color: #249044;
+  font-size: 26px;
+}
+
+@media (max-width: 1100px) {
+  .processing-hero-row,
+  .processing-control-card,
+  .option-summary,
+  .option-details,
+  .revenue-breakdown {
+    grid-template-columns: 1fr;
+  }
+
+  .option-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .processing-slide {
+    padding: 16px;
+  }
+
+  .profit-summary-pill {
+    grid-template-columns: 1fr;
+  }
+}

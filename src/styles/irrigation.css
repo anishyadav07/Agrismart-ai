@@ -1,0 +1,280 @@
+.irrigation-section {
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+  border: 1px solid rgba(148, 255, 190, .16);
+  border-radius: 24px;
+  color: #f4fff8;
+  background:
+    radial-gradient(circle at 84% 10%, rgba(37, 99, 235, .28), transparent 25rem),
+    radial-gradient(circle at 12% 80%, rgba(34, 197, 94, .2), transparent 20rem),
+    linear-gradient(145deg, rgba(6, 26, 20, .94), rgba(3, 14, 10, .9));
+  box-shadow: 0 24px 70px rgba(4, 20, 12, .28);
+}
+
+.irrigation-hero,
+.irrigation-form-panel,
+.irrigation-decision-panel,
+.irrigation-output-card,
+.precision-insight-card {
+  border: 1px solid rgba(148, 255, 190, .14);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .06);
+  backdrop-filter: blur(18px);
+}
+
+.irrigation-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  padding: 22px;
+}
+
+.irrigation-hero h2 {
+  color: #f4fff8;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.05;
+}
+
+.irrigation-hero p,
+.irrigation-form-panel label,
+.irrigation-decision-panel p,
+.irrigation-output-card p,
+.precision-insight-card li {
+  color: rgba(232, 255, 240, .78);
+}
+
+.water-drop-orbit {
+  display: grid;
+  place-items: center;
+  width: 94px;
+  height: 94px;
+  border-radius: 50%;
+  color: #05140d;
+  background: #7dffad;
+  font-size: 38px;
+  box-shadow: 0 0 0 18px rgba(125, 255, 173, .08);
+  animation: waterFloat 2.2s ease-in-out infinite;
+}
+
+.irrigation-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, .65fr);
+  gap: 16px;
+}
+
+.irrigation-form-panel,
+.irrigation-decision-panel,
+.precision-insight-card {
+  padding: 20px;
+}
+
+.irrigation-form-panel h3,
+.irrigation-decision-panel h3,
+.precision-insight-card h3 {
+  color: #f4fff8;
+}
+
+.irrigation-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.irrigation-form-grid label {
+  display: grid;
+  gap: 7px;
+  font-weight: 900;
+}
+
+.irrigation-form-panel button,
+.precision-insight-card button {
+  min-height: 44px;
+  margin-top: 14px;
+  padding: 0 14px;
+  border-radius: 13px;
+  color: #05140d;
+  background: #9fffc4;
+  font-weight: 900;
+}
+
+.decision-badge {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #05140d;
+  background: #fde68a;
+  font-weight: 900;
+}
+
+.decision-badge.yes { background: #bfdbfe; }
+.decision-badge.no { background: #9fffc4; }
+
+.water-meter {
+  position: relative;
+  width: 92px;
+  height: 160px;
+  overflow: hidden;
+  margin: 18px 0 10px;
+  border: 2px solid rgba(159, 255, 196, .32);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .08);
+}
+
+.water-meter span {
+  position: absolute;
+  inset: auto 0 0;
+  background: linear-gradient(180deg, #38bdf8, #22c55e);
+  transition: height .3s ease;
+}
+
+.irrigation-output-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.irrigation-output-card {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+}
+
+.irrigation-output-card svg {
+  color: #9fffc4;
+  font-size: 26px;
+}
+
+.irrigation-output-card span {
+  color: #9fffc4;
+  font-weight: 900;
+}
+
+.irrigation-output-card h3 {
+  color: #f4fff8;
+  font-size: 26px;
+}
+
+.irrigation-timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.irrigation-timeline span {
+  padding: 13px 14px;
+  border: 1px solid rgba(148, 255, 190, .14);
+  border-radius: 16px;
+  color: #f4fff8;
+  background: rgba(255, 255, 255, .07);
+  font-weight: 900;
+}
+
+.irrigation-timeline span.active {
+  border-color: rgba(34, 197, 94, .32);
+  color: #9fffc4;
+}
+
+.irrigation-timeline span.warn {
+  border-color: rgba(251, 191, 36, .35);
+  color: #fde68a;
+}
+
+.precision-insight-card ul {
+  display: grid;
+  gap: 7px;
+  margin-top: 10px;
+  padding-left: 18px;
+}
+
+@keyframes waterFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@media (max-width: 980px) {
+  .irrigation-hero,
+  .irrigation-layout {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .irrigation-section {
+    padding: 16px;
+  }
+}
+
+.irrigation-section {
+  color: var(--text);
+  border-color: var(--line);
+  background:
+    radial-gradient(circle at 85% 12%, rgba(37, 99, 235, .12), transparent 22rem),
+    radial-gradient(circle at 15% 80%, rgba(34, 197, 94, .14), transparent 20rem),
+    var(--soft);
+  box-shadow: var(--shadow);
+}
+
+.irrigation-hero,
+.irrigation-form-panel,
+.irrigation-decision-panel,
+.irrigation-output-card,
+.precision-insight-card {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, .78);
+}
+
+.irrigation-hero h2,
+.irrigation-form-panel h3,
+.irrigation-decision-panel h3,
+.irrigation-output-card h3,
+.precision-insight-card h3,
+.irrigation-timeline span {
+  color: var(--text);
+}
+
+.irrigation-hero p,
+.irrigation-decision-panel p,
+.irrigation-output-card p {
+  color: var(--muted);
+}
+
+.irrigation-output-card svg,
+.irrigation-output-card span {
+  color: var(--neon);
+}
+
+.irrigation-timeline span {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, .78);
+}
+
+.irrigation-timeline span.active {
+  color: #15803d;
+}
+
+/* Contrast polish: replace pale green text with readable deep tones */
+.irrigation-output-card svg,
+.irrigation-output-card span,
+.water-drop-orbit svg,
+.decision-badge.no,
+.precision-insight-card .eyebrow {
+  color: #14532d;
+}
+
+.irrigation-form-panel label,
+.irrigation-decision-panel small,
+.precision-insight-card li {
+  color: var(--muted);
+}
+
+.irrigation-output-card h3,
+.irrigation-timeline span.active {
+  color: #14532d;
+}

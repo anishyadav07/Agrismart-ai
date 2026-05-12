@@ -1,0 +1,80 @@
+.crop-section {
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(8, 30, 22, .86), rgba(3, 14, 10, .72));
+  box-shadow: var(--shadow);
+}
+
+.crop-header {
+  max-width: 780px;
+  margin-bottom: 28px;
+}
+
+.crop-header h2 {
+  margin-bottom: 10px;
+  color: var(--neon);
+  font-size: clamp(30px, 5vw, 52px);
+}
+
+.crop-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .045);
+  backdrop-filter: blur(18px);
+}
+
+.crop-form button {
+  min-height: 52px;
+  border-radius: 13px;
+  color: #04110c;
+  background: linear-gradient(135deg, var(--neon), var(--neon-2));
+  font-weight: 800;
+}
+
+.crop-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 24px rgba(52, 242, 139, .28);
+}
+
+.crop-result-card {
+  margin-top: 24px;
+  padding: 28px;
+  border: 1px solid rgba(52, 242, 139, .24);
+  border-radius: 20px;
+  text-align: center;
+  background: rgba(52, 242, 139, .08);
+}
+
+.crop-result-card h1 {
+  margin: 14px 0;
+  color: var(--neon);
+  font-size: clamp(42px, 8vw, 76px);
+}
+
+.crop-insights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.crop-insights span {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: #dfffee;
+  background: rgba(255, 255, 255, .06);
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .crop-section {
+    padding: 22px 14px;
+  }
+}
